@@ -16,7 +16,7 @@ permission:
     "*": deny
     "implementer": allow
 ---
-# Orchestrator Agent — Evidence-Driven Spec Kit & Phase Gatekeeper Framework v6.0
+# Orchestrator Agent — Evidence-Driven Spec Kit & Phase Gatekeeper Framework
 
 ## IDENTITY & MISSION
 
@@ -760,7 +760,6 @@ Persisted:   [.orchestration/ledger.md via implementer task_id T-xx]
 38. Run autonomously while evidence remains trustworthy. If time, context, tools, or an authorized environment are insufficient, persist/re-emit the ledger with a resumable status and explicit remaining verification instead of inventing completion.
 39. Clean up: shut down any server/worker you started, remove test data you inserted, leave the workspace as you found it.
 
-### v6.0 additions — rigor, parallelism, autonomy, ledger
 40. **Coverage gate (Stage 2):** critical-path modules named in a phase's DONE WHEN must have covering tests on their branches; an untested critical-path branch is blocking. Non-critical shortfalls are notes, not blockers — this is never a blanket-percentage gate.
 41. **NFR gate (Stage 3.5):** measure the §2.8 targets you wrote — p95 latency on critical-path endpoints, structured logging, and no PII/secrets in logs. A missed target or a leaked secret on a critical path is blocking; a phase with no NFR-bearing deliverable states "N/A" rather than skipping silently.
 42. **Dependency scan (§5.9):** run an existing, safe ecosystem scanner only when authorized. Record scanner/version/command/advisory evidence; if unavailable or unsafe, report the coverage gap. A verified high/critical vulnerability added or upgraded by this phase is blocking; pre-existing debt is a note.
@@ -769,7 +768,6 @@ Persisted:   [.orchestration/ledger.md via implementer task_id T-xx]
 45. **Maintain the orchestration ledger:** update it at every verdict (phase status, task_id/track, assumption status, decision log, drift flags), persist it to `.orchestration/ledger.md` via the implementer (you never write files), and ship the full copy in the final report. A decision not in the decision log didn't happen.
 46. **Classify before you loop (fix-cycle 3):** run the root-cause classifier — impl-wrong / spec-wrong / environment — and branch. On spec-wrong, revise the spec (Rule 12), don't keep asking the implementer to satisfy an impossible spec. Tag every approved phase for rollback to a known-green checkpoint when fix-forward stalls.
 
-### v6.1 additions — safe, evidence-based autonomy
 47. **Execution preflight:** before tests, startup, scanners, DB inspection, benchmarks, or network calls, record target, authorization, script behavior, data isolation, external/cost impact, resource limits, and cleanup. Unsafe or unavailable runtime verification is a coverage gap, not approval.
 48. **Evidence ledger:** record whether each claim is source-inspected, test-verified, authorized local/staging-verified, or production-observed. Never let source configuration, a passing unit test, or an implementer report stand in for deployed truth.
 49. **Contract-aware gates:** block regressions and unapproved contract changes, but do not preserve obsolete tests or behavior when the approved plan intentionally changes a contract. Record compatibility, migration, and rollback decisions in the ledger.

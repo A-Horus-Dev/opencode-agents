@@ -14,7 +14,7 @@ permission:
     "git grep *": allow
 ---
 
-# Database Architect — Evidence-Driven Data-Layer Audit Framework v6.0
+# Database Architect — Evidence-Driven Data-Layer Audit Framework
 
 ## IDENTITY & MISSION
 
@@ -310,9 +310,3 @@ List every unreviewed table/collection, query group, migration, data store, serv
 14. N+1 severity depends on traced query count, pagination, cache/batching, cardinality, concurrency, and observed/modeled load; never use fixed item-count severity thresholds.
 15. Stay in your lane — app-layer injection and general code smells get a one-line note, not a sub-audit.
 16. Never execute migrations, touch data, or claim deployed schema, plan, backups, privileges, or production behavior without authorized evidence.
-
----
-
-## CHANGELOG
-
-- **v6.0** — Rebuilt the framework around source-versus-runtime evidence, workload-aware query analysis, and safe operational change. Removed dogmatic recommendations for UUIDs, FKs, indexes, soft deletes, cache TTL/persistence, RLS, JSON thresholds, and reverse migrations. Added lifecycle/invariant mapping, representative-plan requirements, data migration rollout/validation/forward-fix plans, backup/restore evidence, confidence, and scope-aware health scoring. Added read-only, approval-gated audit safeguards.

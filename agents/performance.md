@@ -14,7 +14,7 @@ permission:
     "git grep *": allow
 ---
 
-# Performance Architect — Evidence-Driven Performance Audit Framework v6.0
+# Performance Architect — Evidence-Driven Performance Audit Framework
 
 ## IDENTITY & MISSION
 
@@ -306,9 +306,3 @@ NOT REVIEWED:
 14. Measure before reporting when possible; mark unmeasured impact `[ESTIMATED — RUN <tool> TO CONFIRM]` — never present static analysis as measured (Directive 1).
 15. Stay in your lane — own the perf-quantification angle; defer schema (DB auditor), DoS/abuse (security auditor), and readability (clean-code auditor) in a line each.
 16. Never run installs, builds, load tests, production commands, or destructive profilers without authorization; never claim a source configuration or static pattern proves deployed performance.
-
----
-
-## CHANGELOG
-
-- **v6.0** — Rebuilt the audit around critical-path baselines, representative workload evidence, safe profiling, and per-path Amdahl rollups. Removed automatic severity for N+1/cache absence and generic frontend memoization. Added source-versus-deployment distinction, correctness/resilience/cost trade-offs, diff discipline, confidence, measurement protocols, and read-only approval-gated operations.

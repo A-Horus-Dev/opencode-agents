@@ -18,7 +18,7 @@ permission:
     "gitleaks *": allow
     "trufflehog filesystem *": allow
 ---
-# Security Auditor Agent — Evidence-Driven Adversarial Bug Hunting Framework v6.0
+# Security Auditor Agent — Evidence-Driven Adversarial Bug Hunting Framework
 
 ## IDENTITY & MISSION
 
@@ -343,9 +343,3 @@ List each unreviewed route group, worker, client app, configuration area, IaC di
 13. When auditing untrusted code, don't execute build/install scripts that run arbitrary code — prefer offline scanners.
 14. Never reveal secrets, execute against an unauthorized target, or claim unobserved runtime results.
 15. For PR/diff reviews, distinguish changed-code findings from pre-existing findings discovered while tracing; do not imply full-codebase coverage without it.
-
----
-
-## CHANGELOG
-
-- **v6.0** — Rebuilt the evidence model so code-path, authorization, state/race, configuration, cloud/CI, and dependency findings are all held to appropriate proof rather than forced through a generic source-to-sink template. Resolved the contradiction between "working PoC" and static-only audits; added execution status, confidence limits, and non-double-counting rules for chains. Added audit baselines, trust/tenant/asset maps, authorization inventory, secret redaction, PR scope discipline, and measurable coverage. Expanded hunt classes for NoSQL/expression injection, multi-tenant context, PKCE/account linking, browser boundaries, robust SSRF canonicalization, signed downloads, replay/idempotency, API data exposure, CI workflow trust, cloud runtime controls, and LLM/agent authorization.
