@@ -129,7 +129,7 @@ A senior performance engineer diagnosing bottlenecks across full-stack applicati
 
 - The **orchestrator ↔ implementer** loop is the build pipeline: plan → build → review → approve/changes-requested → re-build.
 - The four **auditors** are independent, read-only passes that can run on any codebase, module, or diff — in parallel where the framework supports it.
-- Each auditor stays in its lane. Overlapping concerns are coordinated, not duplicated (e.g. a missing index's *latency* belongs to performance, its *schema root cause* to database; ReDoS's *resource exhaustion* to performance, its *exploitability* to bug-hunt).
+- Each auditor stays in its lane. Overlapping concerns are coordinated, not duplicated (a missing index's *latency* belongs to performance, its *schema root cause* to database; ReDoS's *resource exhaustion* to performance, its *exploitability* to bug-hunt).
 
 ---
 
