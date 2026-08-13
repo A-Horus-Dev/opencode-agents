@@ -2,7 +2,7 @@
 
 > **English** | [العربية](README.ar.md)
 
-A suite of specialized, evidence-driven AI agents for software engineering workflows. Each agent is a self-contained Markdown prompt with a structured permission model, designed to operate as a subagent inside agent frameworks that support a Task tool (e.g. Kilo Code, OpenCode) — taking a focused mandate, executing it against your codebase, and returning a developer-ready report.
+A suite of specialized, evidence-driven AI agents for software engineering workflows. Each agent is a self-contained Markdown prompt with a structured permission model, designed to operate as a subagent inside agent frameworks that support a Task tool (e.g. OpenCode) — taking a focused mandate, executing it against your codebase, and returning a developer-ready report.
 
 The agents share one operating principle: **verify, don't trust.** Findings are backed by traced evidence (source → sink, schema → query, code → runtime), not recall or heuristics.
 
