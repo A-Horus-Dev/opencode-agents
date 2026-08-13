@@ -135,28 +135,23 @@
 
 ## التثبيت
 
-هذه الوكلاء ملفات Markdown عادية. ثبّتها بنسخ مجلد `agents/` إلى مجلد وكلاء إطار عملك.
+هذه الوكلاء ملفات Markdown عادية. ثبّتها بنسخ مجلد `agents/` إلى مجلد وكلاء OpenCode الخاص بك.
 
-### Kilo Code
-
-```bash
-# وكلاء على مستوى المشروع (موصى به، متابعة بالإصدارات مع المستودع)
-mkdir -p .kilo/agent
-cp agents/*.md .kilo/agent/
-
-# وكلاء عامة (متاحة عبر كل المشاريع)
-mkdir -p ~/.config/kilo/agents
-cp agents/*.md ~/.config/kilo/agents/
-```
-
-### OpenCode
+### عام (متاح عبر كل المشاريع)
 
 ```bash
-mkdir -p ~/.opencode/agent
-cp agents/*.md ~/.opencode/agent/
+mkdir -p ~/.config/opencode/agents
+cp agents/*.md ~/.config/opencode/agents/
 ```
 
-أعد تشغيل جلسة الوكيل بعد النسخ. يقرأ الإطار YAML frontmatter لكل ملف لتسجيل الوكيل ووصفه ووضعه وصلاحياته.
+### على مستوى المشروع (متابعة بالإصدارات مع المستودع)
+
+```bash
+mkdir -p .opencode/agent
+cp agents/*.md .opencode/agent/
+```
+
+أعد تشغيل جلسة OpenCode بعد النسخ. يقرأ OpenCode الـ YAML frontmatter لكل ملف لتسجيل الوكيل ووصفه ووضعه وصلاحياته.
 
 ---
 

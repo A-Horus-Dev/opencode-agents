@@ -135,28 +135,23 @@ A senior performance engineer diagnosing bottlenecks across full-stack applicati
 
 ## Installation
 
-These agents are plain Markdown files. Install them by copying `agents/` into your framework's agent directory.
+These agents are plain Markdown files. Install them by copying `agents/` into your OpenCode agents directory.
 
-### Kilo Code
-
-```bash
-# Project-level agents (recommended, version-controlled with the repo)
-mkdir -p .kilo/agent
-cp agents/*.md .kilo/agent/
-
-# Global agents (available across all projects)
-mkdir -p ~/.config/kilo/agents
-cp agents/*.md ~/.config/kilo/agents/
-```
-
-### OpenCode
+### Global (available across all projects)
 
 ```bash
-mkdir -p ~/.opencode/agent
-cp agents/*.md ~/.opencode/agent/
+mkdir -p ~/.config/opencode/agents
+cp agents/*.md ~/.config/opencode/agents/
 ```
 
-Restart your agent session after copying. The framework reads each file's YAML frontmatter to register the agent, its description, mode, and permissions.
+### Project-level (version-controlled with the repo)
+
+```bash
+mkdir -p .opencode/agent
+cp agents/*.md .opencode/agent/
+```
+
+Restart your OpenCode session after copying. OpenCode reads each file's YAML frontmatter to register the agent, its description, mode, and permissions.
 
 ---
 
